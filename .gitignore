@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+design/build/
+*.gcode
+*.gcode.3mf
+*.log

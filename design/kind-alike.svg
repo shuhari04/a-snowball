@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1399" viewBox="-49.44 -49.44 523.09 304.88" role="img" aria-labelledby="title">
+  <title id="title">kind alike</title>
+  <rect id="background" x="-50" y="-50" width="525" height="306" fill="#1746D6"/>
+  <g id="KIND" fill="#FFFFFF" fill-rule="evenodd">
+    <path id="K1" d="M0 0H7.44L24 16.56V35.585217L60.625596 0H84.0576L88.464381 4.406781L51.945 39.8888L93 100H64.808435L34.998712 56.353715L24 67.04V100H16.56L0 83.44Z"/>
+    <path id="I1" transform="translate(106 0)" d="M0 0H7.44L24 16.56V100H0Z"/>
+    <path id="N" transform="translate(143 0)" d="M0 0H23.28L64.72 60.796938V0H71.44L88 16.56V100H64.72L23.28 39.203062V100H16.56L0 83.44Z"/>
+    <path id="D" transform="translate(244 0)" d="M0 0H37C65.407 0 88 22.15 88 50S65.407 100 37 100H16.56L0 83.44ZM24 22.08H37C52.039 22.08 64 34.44856 64 50S52.039 77.92 37 77.92H24Z"/>
+  </g>
+  <g id="symbol" fill="#B8FC75" fill-rule="evenodd">
+    <path id="a" transform="translate(345 11) scale(.89)" d="M2 32C4 11 21 0 45 0C73 0 89 12 89 37V82.44L72.44 99H65V87C57 96 46 100 31 100C12 100 0 89 0 72C0 54 12 44 37 41L65 38V35C65 25 58 20 45 20C34 20 27 24 25 32ZM65 54L42 57C29 59 24 63 24 71C24 77 29 81 39 81C54 81 65 73 65 61Z"/>
+    <path id="apostrophe" transform="translate(0 109) scale(1.316712329)" d="M0 9.6L9.6 0H34.32V28Q34.32 51 4 58L1 47Q17.8464 41 17.8464 32H0Z"/>
+  </g>
+  <g id="LIKE" transform="translate(63.295329584 106) scale(1.088 1)" fill="#FFFFFF">
+    <path id="L" d="M0 16.56L15.220588 0H24V77.92H73V83.44L57.779412 100H0Z"/>
+    <path id="I2" transform="translate(94.574347554 0)" d="M0 16.56L15.220588 0H24V83.44L8.779412 100H0Z"/>
+    <path id="K2" transform="translate(140.148695108 0)" d="M0 16.56L15.220588 0H24V35.585217L60.625596 0H93L51.945 39.8888L93 100H64.808435L34.998712 56.353715L24 67.04V100H0Z"/>
+    <path id="E" transform="translate(254.723042661 0)" d="M0 0H77V22.08H24V38.6224H71V59.3776H24V77.92H77V83.44L61.779412 100H0Z"/>
+  </g>
+</svg>

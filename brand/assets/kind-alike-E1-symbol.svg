@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="0 0 1000 1000" role="img" aria-labelledby="title">
+ <title id="title">kind alike E1 · Symbol</title>
+ <rect id="background" width="1000" height="1000" fill="#1746D6"/>
+ <g transform="translate(188.00000 204.53998) scale(5.22654588)">
+  <g id="symbol" fill="#B8FC75" fill-rule="evenodd">
+    <path id="a" transform="translate(0 10)" d="M2 32C4 11 21 0 45 0C73 0 89 12 89 37V83L73 99H65V87C57 96 46 100 31 100C12 100 0 89 0 72C0 54 12 44 37 41L65 38V35C65 25 58 20 45 20C34 20 27 24 25 32ZM65 54L42 57C29 59 24 63 24 71C24 77 29 81 39 81C54 81 65 73 65 61Z"/>
+    <path id="apostrophe" transform="translate(97 0) scale(0.92)" d="M0 10.5L10.5 0H34.32V28Q34.32 51 4 58L1 47Q17.8464 41 17.8464 32H0Z"/>
+  </g>
+</g>
+</svg>
