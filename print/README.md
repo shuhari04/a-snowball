@@ -61,3 +61,9 @@ A1-PETG 目录提供可编辑的 Bambu Studio 工程，适用于拓竹 A1、0.4 
 STL 目录提供独立零件。手柄 arm 和 arm-KIND 各 1 件，每个模头 A 与 B 各 1 件。lock 打 2 枚。pin 配 keeper 或 keeper-relaxed。螺丝版按规格选 sleeve 轴套和 flat 平垫片、seat 嵌母垫片。单独导入 STL 时需自行设置壳体分区和重复件数量。
 
 用 Bambu Studio 2.9.2.62 完成 A1 切片检查。表内用时和用量是整盘估算。本次修改的 5 对模头已做数字装配、开合和脱模检查。新版卡扣弹性、螺母配合、脱雪表现与低温耐久仍待实测。配图和离线 3D 预览为模型渲染。方块的圆角半径为 2 mm。使用时避开铰链和夹口，勿强压硬冰。
+
+## 附加文件
+
+- [04、12、16 六件合盘](combo/a-snowball-04-12-16.3mf) · [排盘预览](combo/plate-preview.png)。内含圆球、方块和三层便便的 A、B 半模，不含手柄与转轴。
+- [02、10 精简网格](compact)用于减小文件体积，零件与同号工程对应。
+- [SHA256SUMS](SHA256SUMS) 包含本目录全部 3MF、STL、PDF 与 3D 预览文件的校验值。在本目录执行 `shasum -a 256 -c SHA256SUMS` 可核对完整性。

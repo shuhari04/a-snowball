@@ -30,3 +30,8 @@ python plate.py
 | [casts.py](casts.py) · [pads.py](pads.py) | 9 款扩展模头与猫爪肉垫细节 |
 | [improve.py](improve.py) · [marks.py](marks.py) | 外壳、滑轨支撑片和识别图案 |
 | [jobs.py](jobs.py) · [zone.py](zone.py) · [plate.py](plate.py) | 排盘、减重区域与工程导出 |
+
+## 附加工程
+
+- `python combo.py` 从原版 04、12、16 读取六件模型及减重设置，按 [placement.json](placement.json) 的位置生成组合盘，写入 `build/3mf`。
+- [repack-mesh.py](repack-mesh.py) 是为两个骷髅工程减面使用的 Blender 脚本。运行时在 `--` 后依次传入输入和输出 3MF 路径。输出路径应与原文件不同。
